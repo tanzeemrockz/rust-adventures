@@ -1,5 +1,9 @@
+use std::io::{self, Write}; 
+
 fn main() {
-    let a: i32 = 5;
-    let b: i32 = 10;
-    println!("{}", a.max(b));
+    let mut input = String::new();
+    print!("Hey there! What is your name? $> ");
+    io::stdout().flush().unwrap();
+    io::stdin().read_line(&mut input).unwrap();
+    println!("Hi, {}!", input.trim());
 }
