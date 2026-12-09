@@ -8,7 +8,7 @@ I built this project to learn the basics of Rust.
 
 ## Features
 
-Nothing exceptional, just some basic addition, subtraction, & multiplication. 
+Nothing exceptional, just some basic addition, subtraction, & multiplication. It also asks you if you want to continue with the same kind of operations or move to a new one.
 
 ## Crates used
 
